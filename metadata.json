@@ -1,0 +1,5 @@
+{
+  "name": "Simulation Syllabus Explorer",
+  "description": "An interactive web application to explore the 'Simulation and Modeling' syllabus. It provides AI-generated explanations for each topic and features a Q&A chatbot to answer student questions.",
+  "requestFramePermissions": []
+}
